@@ -48,6 +48,13 @@ The Five9 Addin itself is able to parse the shape data from the call flow to cre
 1. The file loaded earlier should be populated with wav file names (full file name “file.wav”).  This button will then upload those pre-recorded wav files onto the server
 2. If the files are loaded into multiple folder locations it is advisable to use the “Use Full Paths rather than Folder Browser” option which means you want the file names in the loaded TSV/CSV to be “c:\folder location\file.wav”.
 3. Note that there is no file conversion happening so the files must be in the correct mu-law format to be uploaded.
+
+```
+Prompt Name,Description,Default|en-US|Joanna
+CA_Holiday,Prompt,CA_Holiday.wav
+CA_Outage,Prompt,CA_Outage.wav
+```
+
 # Five9 Call Flow Add-in
 When using the call flow addin, the updated five9 shapes have been coded to allow the “Compile Automated Tables” export function to create an uploadable CSV file of all prompts in shapes from the visio document.
 Please note that the visio addin is a work in progress, and not all shapes are 100% supported yet. There may be some cleanup that has to happen with the table after generation.
