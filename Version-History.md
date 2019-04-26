@@ -9,3 +9,13 @@ Added Description field to Campaign
 Added button that references the issue page
 
 Updated Wave File Manager to use a background thread to perform operations.
+
+# 1.8
+## Shape Updates
+Converted some shapes to a new "generic" version, and restricted all connections to shapes to their connection points.
+Added a "version number" to the template to allow identifying what shapes can be updated
+Updated shape text to make the shapes smaller
+Fixed If/Else exit points being swapped
+
+## Addin Update
+Fixed bug with Wave File Manager's bulk upload created from 1.7 update
