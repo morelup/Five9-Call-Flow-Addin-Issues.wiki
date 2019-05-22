@@ -1,3 +1,12 @@
+# 1.9 - Pending
+## Shape Updates
+Finished converting the majority of the shapes from their beta version to functional versions made for five9
+Modified menu,if/else,case to have their connections points on the primary shape
+
+## Addin Updates
+Added logic so if you forget the .wav on the filename for bulk imports it will be added.
+Created logic for test script generation (not public use just yet)
+
 # 1.8
 ## Shape Updates
 Converted some shapes to a new "generic" version, and restricted all connections to shapes to their connection points.
