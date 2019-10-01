@@ -1,4 +1,12 @@
-# 1.9 - Pending
+#1.10
+##VCC -> Visio
+
+##VCC -> Word
+
+##Follow-up Field
+
+
+# 1.9
 ## Shape Updates
 Finished converting the majority of the shapes from their beta version to functional versions made for five9
 Modified menu,if/else,case to have their connections points on the primary shape
