@@ -1,10 +1,23 @@
-#1.10
-##VCC -> Visio
+# 1.11
+## TTS Generation Update
+Due to AWS billing now taking place (trial ending) this version will soon be the oldest version able to do TTS generation due to having a new Auth Key for AWS.  Also an update was done to the audio quality to perform better performance
 
-##VCC -> Word
+## Five9Log
+Added a logging functionality that will be improved upon to allow better debuging when issues arise
 
-##Follow-up Field
+## Shape updates
+Added moduleName to all shapes
 
+## VCC -> Word
+Fixed bugs when objects are not being used in VCC
+
+# 1.10
+## VCC -> Visio
+
+## VCC -> Word
+
+## Follow-up Field
+Added the followup field to allow notation for when issues show up
 
 # 1.9
 ## Shape Updates
