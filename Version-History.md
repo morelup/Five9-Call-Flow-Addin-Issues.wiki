@@ -7,7 +7,10 @@ Added a logging functionality that will be improved upon to allow better debugin
 
 ## Shape updates
 Added moduleName to all shapes
+
 removed the # sign option from menus
+
+swapped generation logic so the if/else shape should have the flipped destination issue improved upon.
 
 ## VCC -> Word
 Fixed bugs when objects are not being used in VCC
