@@ -7,6 +7,7 @@ Added a logging functionality that will be improved upon to allow better debugin
 
 ## Shape updates
 Added moduleName to all shapes
+removed the # sign option from menus
 
 ## VCC -> Word
 Fixed bugs when objects are not being used in VCC
